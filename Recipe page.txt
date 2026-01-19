@@ -1,0 +1,102 @@
+<!doctype html> 
+<html lang="en">
+    <head> 
+    <meta charset="utf-8"/>
+    <meta name=""viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>recipe page</title>
+</head>
+    <style>
+        body {
+            font-family: arial, helvitica, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800; 
+            margin: 40px auto; 
+            background-color: #ffffff;
+            padding: 30px; 
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 10px
+        }
+        .description {
+            text-align: center;
+            color: #555;
+            margin-bottom: 30px;
+        }
+        img {
+            width: 100%;
+            border-radius: 10px; 
+            margin-bottom: 20px; 
+        }
+        h2 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        ul, ol {
+            margin-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .info {
+            display: flex;
+            justify-content: space-between;
+            background:#fafafa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+        Footer {
+            text-align: center;
+            margin-top: 40;
+            font-size: 0.8rem;
+            color: #777;
+        }
+    </style>
+    </head>
+    <body> 
+        <div class="container">
+            <h1> classic panckaes</h1>
+            <p class-"description">fluffy, simple pancakes perfect for breakfast.</p>
+        
+            <img src=""https://via.placeholder.com/800x400" alt="Pancakes" />
+        
+        <div class="info">
+            <span><strong>Prep time:</strong> 10 mins</span>
+            <span><strong>cook time:</strong> 15 mins</span>
+            <span><strong>Servings:</strong> 4</span>
+        </div>
+
+        <h2>ingredients</h2>
+        <ui>
+            <li>1 1/2 cups all-purpose flour</li>
+             <li>3 1/2 tsp baking powder</li>
+              <li>1 tbsp sugar</li>
+               <li>1/4 tsp salt</li>
+                <li>1 1/4 cups milk</li>
+                 <li>1 egg</li>
+                  <li>3 tbsp melted butter</li>
+        </ui>
+        <h2>instructions</h2>
+        <ol>
+        <li>In a bowl, mix flour, baking powder, sugar, and salt.</li>
+      <li>Add milk, egg, and melted butter. Stir until smooth.</li>
+      <li>Heat a lightly oiled pan over medium heat.</li>
+      <li>Pour batter onto the pan and cook until bubbles form.</li>
+      <li>Flip and cook until golden brown.</li>
+        </ol>
+
+        <footer>
+            © 2026 Recipe Page Demo
+        </footer>
+        </div>
+    </body>
+</html>
